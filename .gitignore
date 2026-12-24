@@ -1,0 +1,21 @@
+# Excel temporary & lock files
+~$*
+*.tmp
+*.bak
+
+# VBA editor / add-in artifacts
+*.frx
+*.exd
+*.xla
+*.xlam
+
+# OS & editor metadata
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+
+# Optional: uncomment if you prefer keeping raw/generated exports out of Git
+# data_raw/*.csv
+# workbook/*.xlsx

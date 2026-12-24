@@ -14,3 +14,11 @@ LIMPIEZA VBA/
 │   └── mod_bi_data_cleaning.bas    # Version-controlled VBA module
 └── workbook/
     └── bi_limpieza.xlsm            # Workbook with control button, raw_data, clean_data, audit_log
+
+## Screenshots
+
+### Before (Raw Data with Encoding & Formatting Issues)
+![Before Cleaning](screenshot/dirty_data.png)
+
+### After (Cleaned Data & Audit Log)
+![After Cleaning](screenshot/clean_data.png)
